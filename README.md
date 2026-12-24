@@ -8,7 +8,7 @@ Turning raw data into meaningful insights and business decisions.
 
 ## 💼 About Me
 
-- 📊 Data Analyst with 2+ years of experience in Data Analytics.
+- 📊 Data Analyst with 3 years of experience in Data Analytics.
 - 📈 Experienced in business intelligence, reporting automation and data analysis.
 - 💡 Passionate about solving business problems using data.
 - 🤖 Exploring Generative AI and AI-powered automation.
@@ -39,7 +39,7 @@ Turning raw data into meaningful insights and business decisions.
 ### 🤖 Generative AI
 
 <p align="left">
-<img src="https://cdn.simpleicons.org/openai/412991" height="45"/>
+<img src="https://img.icons8.com/ios-filled/100/FFFFFF/chatgpt.png" height="4"/>
 <img src="https://cdn.simpleicons.org/claude/D97757" height="45"/>
 <img src="https://cdn.simpleicons.org/githubcopilot/000000" height="45"/>
 </p>
