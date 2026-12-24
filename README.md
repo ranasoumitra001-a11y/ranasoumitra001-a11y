@@ -100,12 +100,7 @@ Turning raw data into meaningful insights and business decisions.
 <p align="left">
 <a href="https://www.linkedin.com/in/soumitra-rana-480501227/" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank">
-<img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub"/>
-</a>
-</p>
-<a href="https://github.com/YOUR-GITHUB-USERNAME">
+<a href="https://github.com/ranasoumitra001-a11y">
 <img src="https://skillicons.dev/icons?i=github" height="40"/>
 </a>
 </p>
