@@ -39,7 +39,7 @@ Turning raw data into meaningful insights and business decisions.
 ### 🤖 Generative AI
 
 <p align="left">
-<img src="https://img.icons8.com/ios-filled/100/FFFFFF/chatgpt.png" height="4"/>
+<img src="https://img.icons8.com/color/96/chatgpt.png" height="50" alt="ChatGPT"/>
 <img src="https://cdn.simpleicons.org/claude/D97757" height="45"/>
 <img src="https://cdn.simpleicons.org/githubcopilot/000000" height="45"/>
 </p>
