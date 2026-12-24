@@ -95,9 +95,16 @@ Turning raw data into meaningful insights and business decisions.
 ## 🤝 Let's Connect
 
 <p align="left">
-<a href="YOUR-LINKEDIN-URL">
-<img src="www.linkedin.com/in/soumitra-rana-480501227" height="40"/>
+## 🤝 Let's Connect
+
+<p align="left">
+<a href="https://www.linkedin.com/in/soumitra-rana-480501227/" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn"/>
 </a>
+<a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub"/>
+</a>
+</p>
 <a href="https://github.com/YOUR-GITHUB-USERNAME">
 <img src="https://skillicons.dev/icons?i=github" height="40"/>
 </a>
