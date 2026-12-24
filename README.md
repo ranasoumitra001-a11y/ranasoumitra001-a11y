@@ -6,34 +6,48 @@ Turning raw data into meaningful insights and business decisions.
 
 ---
 
-## 🛠️ Technical Skills
+## 💼 About Me
 
-### 📊 Data Analytics & Visualization
+- 📊 Data Analyst with 2+ years of experience in Data Analytics.
+- 📈 Experienced in business intelligence, reporting automation and data analysis.
+- 💡 Passionate about solving business problems using data.
+- 🤖 Exploring Generative AI and AI-powered automation.
+- 🎯 Interested in Data Analyst, Business Analyst and Product Analyst roles.
+
+---
+
 ## 🛠️ Tech Stack & Tools
 
-### Data Analytics
+### 📊 Data Analytics
+
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres" height="45"/>
+<img src="https://skillicons.dev/icons?i=python,mysql" height="45"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="45"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="45"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="45"/>
 <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" height="45"/>
 </p>
 
-### Business Intelligence
+### 📈 Business Intelligence
+
 <p align="left">
 <img src="https://img.icons8.com/color/96/power-bi.png" height="45"/>
 <img src="https://img.icons8.com/color/96/microsoft-excel-2019.png" height="45"/>
 <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" height="45"/>
 </p>
 
-### Generative AI
+### 🤖 Generative AI
+
 <p align="left">
 <img src="https://cdn.simpleicons.org/openai/412991" height="45"/>
 <img src="https://cdn.simpleicons.org/claude/D97757" height="45"/>
 <img src="https://cdn.simpleicons.org/githubcopilot/000000" height="45"/>
 </p>
-### 📈 Analytics & Statistics
+
+---
+
+## 📈 Analytics & Statistics
+
 - Descriptive & Inferential Statistics
 - Exploratory Data Analysis (EDA)
 - Hypothesis Testing
@@ -41,6 +55,7 @@ Turning raw data into meaningful insights and business decisions.
 - Customer Segmentation
 - A/B Testing
 - Cohort & Funnel Analysis
+- Trend Analysis
 - Business Intelligence & Reporting
 
 ---
@@ -60,9 +75,10 @@ Turning raw data into meaningful insights and business decisions.
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
 ---
 
@@ -78,9 +94,21 @@ Turning raw data into meaningful insights and business decisions.
 
 ## 🤝 Let's Connect
 
-- LinkedIn: Add your LinkedIn URL
-- GitHub: Follow my projects and contributions
+<p align="left">
+<a href="YOUR-LINKEDIN-URL">
+<img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+</a>
+<a href="https://github.com/YOUR-GITHUB-USERNAME">
+<img src="https://skillicons.dev/icons?i=github" height="40"/>
+</a>
+</p>
 
 ---
 
-### 💡 Turning Data into Decisions.
+## 👀 Profile Visitors
+
+<img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&color=blueviolet&style=flat-square&label=PROFILE+VIEWS"/>
+
+---
+
+<h3 align="center">💡 Turning Data into Decisions.</h3>
