@@ -9,24 +9,30 @@ Turning raw data into meaningful insights and business decisions.
 ## 🛠️ Technical Skills
 
 ### 📊 Data Analytics & Visualization
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+## 🛠️ Tech Stack & Tools
 
-### 🐍 Python Libraries
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+### Data Analytics
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="45"/>
+<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" height="45"/>
+</p>
 
-### 🤖 Generative AI & AI Tools
-![GenAI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+### Business Intelligence
+<p align="left">
+<img src="https://img.icons8.com/color/96/power-bi.png" height="45"/>
+<img src="https://img.icons8.com/color/96/microsoft-excel-2019.png" height="45"/>
+<img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" height="45"/>
+</p>
 
+### Generative AI
+<p align="left">
+<img src="https://cdn.simpleicons.org/openai/412991" height="45"/>
+<img src="https://cdn.simpleicons.org/claude/D97757" height="45"/>
+<img src="https://cdn.simpleicons.org/githubcopilot/000000" height="45"/>
+</p>
 ### 📈 Analytics & Statistics
 - Descriptive & Inferential Statistics
 - Exploratory Data Analysis (EDA)
