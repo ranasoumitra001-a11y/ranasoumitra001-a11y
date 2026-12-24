@@ -96,7 +96,7 @@ Turning raw data into meaningful insights and business decisions.
 
 <p align="left">
 <a href="YOUR-LINKEDIN-URL">
-<img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+<img src="www.linkedin.com/in/soumitra-rana-480501227" height="40"/>
 </a>
 <a href="https://github.com/YOUR-GITHUB-USERNAME">
 <img src="https://skillicons.dev/icons?i=github" height="40"/>
